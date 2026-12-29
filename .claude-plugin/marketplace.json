@@ -1,0 +1,15 @@
+{
+  "name": "finbaze",
+  "description": "The FinBaze plugin for Claude: bookkeeping, tax and payroll.",
+  "owner": {
+    "name": "FinBaze",
+    "url": "https://finbaze.com"
+  },
+  "plugins": [
+    {
+      "name": "finbaze",
+      "source": "./",
+      "description": "Work in your FinBaze books from Claude, with the FinBaze connector, developer docs and skills."
+    }
+  ]
+}

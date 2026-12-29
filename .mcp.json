@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "finbaze": {
+      "type": "http",
+      "url": "https://mcp.finbaze.com/mcp",
+      "oauth": {
+        "clientId": "finbaze-mcp"
+      }
+    },
+    "finbaze-docs": {
+      "type": "http",
+      "url": "https://mcp.finbaze.com/docs/mcp"
+    }
+  }
+}

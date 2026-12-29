@@ -1,0 +1,19 @@
+{
+  "name": "finbaze",
+  "displayName": "FinBaze",
+  "version": "1.1.0",
+  "description": "Work in your FinBaze books from Claude: invoices, bank, VAT, payroll and reports. Bundles the FinBaze connector, which after you sign in can read and change live books (send, file, publish, delete, pay, refund and change access), the read-only FinBaze developer docs, and skills that teach Claude which steps need a person.",
+  "author": {
+    "name": "FinBaze",
+    "url": "https://finbaze.com"
+  },
+  "homepage": "https://finbaze.com/mcp",
+  "repository": "https://github.com/FinBaze/claude-plugin",
+  "documentationUrl": "https://docs.finbaze.com/en-GB/assistants/use-finbaze-from-assistant",
+  "supportUrl": "https://finbaze.com/contact",
+  "privacyPolicyUrl": "https://finbaze.com/privacy",
+  "termsOfServiceUrl": "https://finbaze.com/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "UNLICENSED",
+  "keywords": ["bookkeeping", "accounting", "vat", "invoices", "payroll", "mcp", "finbaze"]
+}
